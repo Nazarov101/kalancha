@@ -1,0 +1,81 @@
+/* Общие настройки */
+:root {
+    --primary-color: #dc3545; /* Bootstrap danger red */
+    --dark-bg: #1a1a1a;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    padding-top: 76px; /* Отступ под фиксированный хедер */
+}
+
+/* Header & Nav */
+.header__logo {
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+}
+
+.header__link {
+    font-weight: 600;
+    color: #333 !important;
+    transition: color 0.3s;
+}
+
+.header__link:hover {
+    color: var(--primary-color) !important;
+}
+
+/* Mobile Menu (Offcanvas customization) */
+.mobile-menu {
+    width: 280px;
+    border-right: none;
+    box-shadow: 5px 0 15px rgba(0,0,0,0.1);
+}
+
+.mobile-menu__link {
+    border-bottom: 1px solid #f0f0f0;
+    padding: 10px 0;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 80vh;
+    background: url('https://images.unsplash.com/photo-1599831145039-58258e7511b9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+    position: relative;
+    margin-top: -76px; /* Компенсация отступа body, чтобы фон был под хедером */
+}
+
+.hero__overlay {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.6); /* Затемнение */
+    z-index: 1;
+}
+
+.hero__content {
+    z-index: 2;
+}
+
+/* Products Cards */
+.product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+.section--gray {
+    background-color: #f8f9fa;
+}
+
+/* Адаптив для очень маленьких экранов */
+@media (max-width: 576px) {
+    .hero__title {
+        font-size: 2rem;
+    }
+    .hero {
+        min-height: 60vh;
+    }
+}
